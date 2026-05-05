@@ -1,0 +1,8 @@
+[
+  { "country": "Germany", "code": "DE", "city": "Frankfurt", "ping": 18, "load": 24, "ip": "185.2.x.x" },
+  { "country": "USA", "code": "US", "city": "New York", "ping": 85, "load": 45, "ip": "69.162.x.x" },
+  { "country": "UK", "code": "GB", "city": "London", "ping": 22, "load": 12, "ip": "31.13.x.x" },
+  { "country": "Japan", "code": "JP", "city": "Tokyo", "ping": 156, "load": 67, "ip": "103.201.x.x" },
+  { "country": "Singapore", "code": "SG", "city": "Singapore", "ping": 120, "load": 31, "ip": "139.59.x.x" },
+  { "country": "Switzerland", "code": "CH", "city": "Zurich", "ping": 25, "load": 8, "ip": "179.43.x.x" }
+]
